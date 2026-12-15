@@ -1,0 +1,123 @@
+*, *::before, *::after{
+  box-sizing: border-box;
+}
+  /* #### Base de la page ####*/
+body{
+  background-color:white;
+  color: rgb(5, 5, 77);
+  line-height: 1.5;
+  font-size: 1.2rem;
+  font-family:  sans-serif, monospace;
+}
+  /* #### En-tête et menu ####*/
+.conteneur{
+  display: flex;
+  justify-content: space-around;
+  margin: 30px, 30px, 30px, 30px;
+  align-items:first baseline;
+  background-color: #299687;
+
+}
+.liste {
+  list-style:none ;
+  margin-top: 30px;
+  cursor: pointer;
+}
+.liste a:link{
+  color: black;
+  text-decoration: none;
+}
+.liste a:visited{
+  color:#da8019;
+}
+.liste a:hover{
+  font-size:medium;
+  color: rgb(183, 247, 34);
+  margin: 1px;
+}
+.liste a:active{
+  color: rgb(0, 0, 0);
+}
+.liste a:focus-visible{
+  outline: 4px solid rgb(240, 91, 91) ;
+  outline-offset: 300px ;
+    /*text-decoration: none;*/
+}
+
+
+#para{
+    
+  margin-inline-end: 30px;
+}
+  /* #### Sections #### */
+section{
+  padding: 30px;
+  border-radius:5px;
+  box-shadow: 0px 1px #b5b3b6;
+  overflow:visible;
+  max-width:max-content ;
+ 
+
+}
+#profil img{
+  
+  display: block;
+  width: 200px;
+  height: 200px;
+  max-width: 200px;
+  object-fit: cover;
+  border: 3px solid blue;
+  margin: 0 auto 2.25rem auto;
+  border-radius: 50%;
+  margin-inline-end: 30px;
+
+}
+  /* #### Compétences #### */
+#competence{
+  flex-wrap: wrap;
+
+}
+  /* #### Tableau #### */
+#parcours table{
+  border-collapse: collapse ;
+  width: 100%;
+    
+}
+#parcours th,td{
+  border: 3px solid #000000 ;
+  padding: 1rem;
+  text-align: left;
+}
+
+  /* #### Formulaire #### */
+form{
+  width: 300px;
+}
+#name,#email,#un_message{
+  width: 300px;
+  display:flex;
+  gap: 30px;
+}
+#name,#email,#un_message:focus-visible{
+  outline: 1px solid greenyellow;
+  outline-offset: 0px;
+  background-color: rgb(238, 238, 234);
+}
+button:hover{
+  font-size:medium;
+  color: rgb(0, 0, 0);
+  background-color: rgb(197, 26, 26);
+}
+button:active{
+  background-color: rgba(12, 255, 65, 0.9);
+}
+#contact{
+  display: flex;
+  gap: 40px;
+}
+  /* #### Pied de la page #### */
+footer{
+  color: rgb(0, 0, 0);
+  text-align: center;
+}
+
